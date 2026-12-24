@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bpl665da5p614"]
+
+[ext_resource type="Texture2D" uid="uid://nsqgxi72ud6e" path="res://player/OIP.webp" id="1_00pbt"]
+
+[resource]
+transparency = 1
+albedo_color = Color(0.30980393, 0.30980393, 0.30980393, 0.9254902)
+albedo_texture = ExtResource("1_00pbt")
+refraction_scale = -0.03
+refraction_texture = ExtResource("1_00pbt")
+fov_override = 18.6

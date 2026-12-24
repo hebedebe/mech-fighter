@@ -1,0 +1,17 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1798108467
+icon.svg::CompressedTexture2D::7749270793525567303::1798083293::1798083313::1::::<><><>0<>0<>ff4b7a3a2b052f2786d5b3f493596fb9<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1798083293::0::1::::<><><>0<>0<><>::
+test_level.tscn::PackedScene::4850828843761199099::1798108467::0::1::::<><><>0<>0<><>::uid://cycarycvgrp7q::::res://player/player.tscn
+::res://player/::1798108544
+broken-glass-texture-png.webp::CompressedTexture2D::6189857379138983342::1798104679::1798104751::1::::<><><>0<>0<>0120393ad21a07d7a5794213b50b5e0a<>res://.godot/imported/broken-glass-texture-png.webp-e9fb408fd054d489c56a527731331bb1.s3tc.ctex::
+button.blend::PackedScene::2142108915481867207::1798107867::1798108033::1::::<><><>0<>0<>bc4f22acaef8bae59120a9a2aded4b45<>res://.godot/imported/button.blend-0ff79f998b33d835d6a10fc3e09d0c8f.scn::uid://r8d2tjvbeh1e::::res://player/metal.tres<>uid://17xqt3dfkl4t::::res://player/off_light.tres
+cockpit.blend::PackedScene::9016891593845537346::1798108544::1798108552::1::::<><><>0<>0<>116dede1d4c576eb4b06065b3359d9dc<>res://.godot/imported/cockpit.blend-9a97599a87ea62ba083bafd44dc3c449.scn::uid://r8d2tjvbeh1e::::res://player/metal.tres<>uid://bpl665da5p614::::res://player/glass.tres
+OIP.webp::CompressedTexture2D::950597175401483646::1798108440::1798108447::1::::<><><>0<>0<>879e81cd67e09ff14bbfdddfdc7a0462<>res://.godot/imported/OIP.webp-cc66bd12f38279cfb9fe6ef5117402a7.s3tc.ctex::
+PLATEOX2.JPG::CompressedTexture2D::3657074353173037264::1798104589::1798104773::1::::<><><>0<>0<>898db65b80e57097f7b2cd4635b006be<>res://.godot/imported/PLATEOX2.JPG-af00c3ca3dbb2fe431de8ff9998de743.s3tc.ctex::
+player.tscn::PackedScene::6461533993316342932::1798108042::0::1::::<><><>0<>0<><>::uid://d1p35ftgin8vm::::res://player/cockpit.blend<>uid://d4nrwaibwlixt::::res://player/camera_3d.gd<>uid://bogvi78onmur6::::res://player/spot_light_3d.gd<>uid://5rwhrlffaucd::::res://player/button.blend
+glass.tres::StandardMaterial3D::3463900660320690469::1798108467::0::1::::<><><>0<>0<><>::uid://nsqgxi72ud6e::::res://player/OIP.webp
+metal.tres::StandardMaterial3D::1261566187946793636::1798106157::0::1::::<><><>0<>0<><>::uid://bsdrqlhm3n01q::::res://player/PLATEOX2.JPG
+camera_3d.gd::GDScript::9222646916161669529::1798107106::0::1::::<>Camera3D<><>0<>0<><>::
+off_light.tres::StandardMaterial3D::1892396127596432921::1798108018::0::1::::<><><>0<>0<><>::
+spot_light_3d.gd::GDScript::3382741836728962017::1798107451::0::1::::<>SpotLight3D<><>0<>0<><>::

@@ -1,0 +1,8 @@
+res://player/player.tscn
+res://player/player_controller.gd
+res://test_level.tscn
+res://player/glass.tres
+res://player/metal.tres
+res://player/camera_3d.gd
+res://player/spot_light_3d.gd
+res://player/off_light.tres

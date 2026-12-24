@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://r8d2tjvbeh1e"]
+
+[ext_resource type="Texture2D" uid="uid://bsdrqlhm3n01q" path="res://player/PLATEOX2.JPG" id="1_emocv"]
+
+[resource]
+albedo_texture = ExtResource("1_emocv")
+uv1_triplanar = true

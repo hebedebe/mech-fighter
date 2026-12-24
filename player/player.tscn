@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cycarycvgrp7q"]
+
+[ext_resource type="PackedScene" uid="uid://d1p35ftgin8vm" path="res://player/cockpit.blend" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://d4nrwaibwlixt" path="res://player/camera_3d.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://bogvi78onmur6" path="res://player/spot_light_3d.gd" id="3_g1dw6"]
+[ext_resource type="PackedScene" uid="uid://5rwhrlffaucd" path="res://player/button.blend" id="4_yw30f"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_two6a"]
+radius = 3.0
+height = 10.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_g1dw6"]
+
+[node name="MechBody" type="CharacterBody3D" unique_id=321310892]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=733571761]
+shape = SubResource("CapsuleShape3D_two6a")
+
+[node name="CameraTargets" type="Node3D" parent="." unique_id=1394528689]
+
+[node name="Unfocused" type="Node3D" parent="CameraTargets" unique_id=98592072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.034763, 0.4599595)
+
+[node name="Focused" type="Node3D" parent="CameraTargets" unique_id=1847559173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.034763, 1.1463301)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=638377353 node_paths=PackedStringArray("focused_target", "unfocused_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.034763, 1.1463301)
+current = true
+fov = 90.0
+script = ExtResource("1_rkbax")
+focused_target = NodePath("../CameraTargets/Focused")
+focused_fov = 90.0
+unfocused_target = NodePath("../CameraTargets/Unfocused")
+unfocused_fov = 75.0
+
+[node name="cockpit" parent="." unique_id=1782925863 instance=ExtResource("1_oul6g")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, 0, 1.4, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=2009869024]
+transform = Transform3D(1, 0, 0, 0, 0.057748828, 0.9983311, 0, -0.9983311, 0.057748828, 0, 3.702336, 1.6327531)
+light_color = Color(0.76862746, 1, 1, 1)
+shadow_enabled = true
+script = ExtResource("3_g1dw6")
+noise = SubResource("FastNoiseLite_g1dw6")
+
+[node name="button2" parent="." unique_id=502178472 instance=ExtResource("4_yw30f")]
+transform = Transform3D(0.024304887, -0.92191404, -0.38663137, -0.9996527, -0.026354315, -8.94332e-08, -0.010189328, 0.38649714, -0.9222343, 1.6138638, 2.7067835, -0.91655743)
+
+[node name="button3" parent="." unique_id=1834080946 instance=ExtResource("4_yw30f")]
+transform = Transform3D(0.024304887, -0.92191404, -0.38663137, -0.9996527, -0.026354315, -8.94332e-08, -0.010189328, 0.38649714, -0.9222343, 1.6138638, 1.8414791, -0.91655743)
